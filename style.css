@@ -1,0 +1,360 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(36, 36, 36);
+    height: 100vh;
+}
+.maincontainer{
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    margin: auto;
+    margin-top: 50px;
+}
+.sidebar{
+    height: 93vh;
+    background-color: rgb(61, 62, 62);
+    border: 2px solid rgb(55, 54, 54);
+    border-radius: 28px;
+    padding: 40px;
+    position: sticky;
+    top: 40px;
+}
+.contentbar{
+   background-color: rgb(61, 62, 62);
+    border: 2px solid rgb(55, 54, 54);
+    border-radius: 28px;
+}
+.profile{
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.profile img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+}
+.profile h2{
+    margin-top: 5px;
+    color: azure;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.profile p{
+    border: 2px solid rgb(33, 33, 33);
+    background-color: rgb(35, 35, 35);
+    color: rgb(240, 210, 15);
+    display: inline;
+    border-radius: 5px;
+}
+.line{
+    height: 1px;
+    width: 260px;
+    background-color: rgb(113, 112, 112);
+    margin-bottom: 30px;
+}
+.phone{
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+.one{
+   color: rgb(26, 25, 25);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.value{
+    color: rgb(228, 225, 225);
+    font-size: 15px;
+}
+.phone a{
+    text-decoration: none;
+}
+.contact,.email{
+    margin-bottom: 16px;
+}
+.social{
+    margin-top: 50px;
+    text-align: center;
+    word-spacing: 30px;
+}
+.social img{
+    height: 24px;
+    width: 24px;
+    transition: 2s ease;
+    filter: brightness(0) saturate(100%) invert(76%) sepia(0%) saturate(1206%) hue-rotate(210deg) brightness(74%) contrast(99%) ;
+}
+.social img:hover{
+    filter: none;
+}
+.contentbar{
+    padding: 40px;
+}
+nav{
+    display: flex;
+    justify-content: end;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+nav a{
+    text-decoration: none;
+    font-weight: 630;
+   color: rgb(18, 17, 17);
+    transition: 0.5s linear;
+}
+.active, nav a:hover{
+    color: rgb(240, 210, 15);
+}
+.bar2{
+    height: 1px;
+    width: 530px;
+    background-color: rgb(113, 112, 112);
+    margin-bottom: 30px;
+}
+#about h2{
+   color: rgb(26, 25, 25);
+}
+.bar{
+    margin-top: 10px;
+    height: 3.6px;
+    width: 60px;
+   background-color: rgb(240, 210, 15);
+   margin-bottom: 20px;
+   border-radius: 5px;
+}
+#about p{
+    text-align: justify;
+   color: rgb(208, 205, 205);
+    margin-bottom: 30px;
+}
+#skills{
+    margin-bottom: 30px;
+}
+#skills h2{
+    color: rgb(26, 25, 25);
+}
+.gridcontainer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+   gap: 40px;
+}
+.image img{
+    height:100px;
+    width:50px ;
+    filter: brightness(0) saturate(100%) invert(90%) sepia(33%) saturate(1945%) hue-rotate(352deg) brightness(95%) contrast(95%);
+}
+.image{
+    border-radius: 10px;
+    border: 2px solid rgb(35, 35, 35);
+    background-color: rgb(46, 41, 41);
+    text-align: center;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.image:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px 5px rgb(48, 47, 47);
+}
+.image h3{
+    font-size: 13px;
+    font-weight: 560;
+    color: gray;
+}
+.year{
+    margin-bottom: 3px;
+    color: rgb(244, 240, 236);
+}
+.degree{
+    margin-bottom: 3px;
+    color: rgb(22, 22, 22);
+    font-size: 18px;
+}
+.collage{
+    margin-bottom: 10px;
+    color: rgb(139, 142, 142);
+}
+.learning{
+    color: rgb(208, 205, 205);
+}
+.edfirst,.edsecond{
+    margin-top: 30px;
+    padding-left: 20px;
+    position: relative;
+   
+}
+.goal{
+    height: 13px;
+    width: 13px;
+    border: 3px solid  rgb(240, 210, 15);
+    border-radius: 10px;
+    position: absolute;
+    top: 0.5px;
+    left: 0px;
+    z-index: 5;
+    
+}
+#edtech{
+    position: relative;
+    z-index: 5px;
+    margin-bottom: 30px;
+}
+.liner{
+    position: absolute;
+     top: 70px;
+    bottom: 0px;
+    border: 1px solid grey;
+   left: 5px;
+}
+.itemcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+.item{
+    padding: 20px;
+    border-radius: 18px;
+     border: 2px solid rgb(35, 35, 35);
+    background-color: rgb(46, 41, 41);
+    transition: transform 0.3s ease,box-shadow 1s ease;
+    
+}
+.item:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 15px 15px rgb(39, 39, 40);
+}
+.card p{
+    margin-top: 5px;
+    margin-bottom: 9px;
+    color: rgb(118, 122, 125);
+
+   
+}
+.card h3{
+    color:rgb(244, 240, 236) ;
+    font-size: 14px;
+    margin-top: 5px;
+}
+.card span{
+    padding-left: 40px;
+    color:  rgb(240, 210, 15);
+    font-size: 12px;
+}
+/* =========================
+   TABLET (≤ 1200px)
+   ========================= */
+@media screen and (max-width: 1200px) {
+
+    .maincontainer{
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .sidebar{
+        position: static;
+        height: auto;
+        width: 100%;
+    }
+
+    .contentbar{
+        width: 100%;
+    }
+
+    .bar2,
+    .line{
+        width: 100%;
+    }
+
+    nav{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================
+   MOBILE (≤ 768px)
+   ========================= */
+@media screen and (max-width: 768px) {
+
+    body{
+        height: auto;
+    }
+
+    .maincontainer{
+        margin-top: 20px;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .sidebar{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .profile img{
+        width: 90px;
+        height: 90px;
+    }
+
+    .gridcontainer{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .itemcontainer{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    nav{
+        justify-content: center;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .image img{
+        height: 70px;
+        width: 40px;
+    }
+
+    .bar2{
+        margin: 20px 0;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE (≤ 480px)
+   ========================= */
+@media screen and (max-width: 480px) {
+
+    .profile h2{
+        font-size: 18px;
+    }
+
+    .profile p{
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+
+    .gridcontainer{
+        grid-template-columns: 1fr;
+    }
+
+    .image{
+        padding: 10px;
+    }
+
+    .item{
+        padding: 15px;
+    }
+
+    nav{
+        font-size: 12px;
+    }
+}
